@@ -59,6 +59,9 @@ If MQTT and HTML options are enabled, basic info is updated from MQTT stream whe
     ### **WORK IN PROGRESS**
 -->
 
+### **WORK IN PROGRESS**
+- (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a serial port is used twice
+
 ### 0.4.3 (2025-11-20)
 - update release workflow and npm trusted publishing
 - dev Depencies
